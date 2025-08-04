@@ -1,0 +1,462 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		40053CFC2E3B646000345011 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 40053CFB2E3B646000345011 /* SnapKit */; };
+		40053D092E3B646A00345011 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053CFE2E3B646A00345011 /* AppDelegate.swift */; };
+		40053D0D2E3B646A00345011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 40053CFF2E3B646A00345011 /* Assets.xcassets */; };
+		40053D102E3B646A00345011 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 40053D052E3B646A00345011 /* LaunchScreen.storyboard */; };
+		40053D152E3B64A600345011 /* DrawShowParentController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D142E3B64A600345011 /* DrawShowParentController.swift */; };
+		40053D172E3B6B0F00345011 /* DrawShowLaunchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D162E3B6B0F00345011 /* DrawShowLaunchController.swift */; };
+		40053D192E3B6CA100345011 /* DrawShowMenuController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D182E3B6CA100345011 /* DrawShowMenuController.swift */; };
+		40053D1B2E3B71F200345011 /* DrawShowInfoController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D1A2E3B71F200345011 /* DrawShowInfoController.swift */; };
+		40053D1D2E3B8F2800345011 /* DrawShowSettingsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D1C2E3B8F2800345011 /* DrawShowSettingsController.swift */; };
+		40053D1F2E3B94BB00345011 /* DrawShowCompleteController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D1E2E3B94BB00345011 /* DrawShowCompleteController.swift */; };
+		40053D212E3B96FA00345011 /* PlayfairDisplay-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 40053D202E3B96FA00345011 /* PlayfairDisplay-Medium.ttf */; };
+		40053D232E3BA3B400345011 /* DrawShowLevelsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D222E3BA3B400345011 /* DrawShowLevelsController.swift */; };
+		40053D252E3BAC1000345011 /* DrawShowGameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D242E3BAC1000345011 /* DrawShowGameController.swift */; };
+		40053D272E3BACB100345011 /* DrawShowShopController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40053D262E3BACB100345011 /* DrawShowShopController.swift */; };
+		401E3B012E3CA4E100908D67 /* DrawShowScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 401E3B002E3CA4E100908D67 /* DrawShowScene.swift */; };
+		401E3B052E3CE02800908D67 /* drawCancel.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 401E3B022E3CE02800908D67 /* drawCancel.mp3 */; };
+		401E3B062E3CE02800908D67 /* drawPinSound.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 401E3B032E3CE02800908D67 /* drawPinSound.mp3 */; };
+		401E3B072E3CE02800908D67 /* drawWinSound.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 401E3B042E3CE02800908D67 /* drawWinSound.mp3 */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		40053CCC2E3B642700345011 /* DrawTheShow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DrawTheShow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		40053CFE2E3B646A00345011 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		40053CFF2E3B646A00345011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		40053D032E3B646A00345011 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		40053D042E3B646A00345011 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		40053D142E3B64A600345011 /* DrawShowParentController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowParentController.swift; sourceTree = "<group>"; };
+		40053D162E3B6B0F00345011 /* DrawShowLaunchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowLaunchController.swift; sourceTree = "<group>"; };
+		40053D182E3B6CA100345011 /* DrawShowMenuController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowMenuController.swift; sourceTree = "<group>"; };
+		40053D1A2E3B71F200345011 /* DrawShowInfoController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowInfoController.swift; sourceTree = "<group>"; };
+		40053D1C2E3B8F2800345011 /* DrawShowSettingsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowSettingsController.swift; sourceTree = "<group>"; };
+		40053D1E2E3B94BB00345011 /* DrawShowCompleteController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowCompleteController.swift; sourceTree = "<group>"; };
+		40053D202E3B96FA00345011 /* PlayfairDisplay-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PlayfairDisplay-Medium.ttf"; sourceTree = "<group>"; };
+		40053D222E3BA3B400345011 /* DrawShowLevelsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowLevelsController.swift; sourceTree = "<group>"; };
+		40053D242E3BAC1000345011 /* DrawShowGameController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowGameController.swift; sourceTree = "<group>"; };
+		40053D262E3BACB100345011 /* DrawShowShopController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowShopController.swift; sourceTree = "<group>"; };
+		401E3B002E3CA4E100908D67 /* DrawShowScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawShowScene.swift; sourceTree = "<group>"; };
+		401E3B022E3CE02800908D67 /* drawCancel.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = drawCancel.mp3; sourceTree = "<group>"; };
+		401E3B032E3CE02800908D67 /* drawPinSound.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = drawPinSound.mp3; sourceTree = "<group>"; };
+		401E3B042E3CE02800908D67 /* drawWinSound.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = drawWinSound.mp3; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		40053CC92E3B642700345011 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40053CFC2E3B646000345011 /* SnapKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		40053CC32E3B642700345011 = {
+			isa = PBXGroup;
+			children = (
+				40053D082E3B646A00345011 /* DrawTheShow */,
+				40053CCD2E3B642700345011 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		40053CCD2E3B642700345011 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				40053CCC2E3B642700345011 /* DrawTheShow.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		40053D082E3B646A00345011 /* DrawTheShow */ = {
+			isa = PBXGroup;
+			children = (
+				40053D132E3B649A00345011 /* DrawShowControllers */,
+				40053D122E3B647E00345011 /* DrawShowAssets */,
+				40053CFE2E3B646A00345011 /* AppDelegate.swift */,
+				40053D032E3B646A00345011 /* Info.plist */,
+			);
+			path = DrawTheShow;
+			sourceTree = "<group>";
+		};
+		40053D122E3B647E00345011 /* DrawShowAssets */ = {
+			isa = PBXGroup;
+			children = (
+				40053D052E3B646A00345011 /* LaunchScreen.storyboard */,
+				40053CFF2E3B646A00345011 /* Assets.xcassets */,
+				40053D202E3B96FA00345011 /* PlayfairDisplay-Medium.ttf */,
+				401E3B022E3CE02800908D67 /* drawCancel.mp3 */,
+				401E3B032E3CE02800908D67 /* drawPinSound.mp3 */,
+				401E3B042E3CE02800908D67 /* drawWinSound.mp3 */,
+			);
+			path = DrawShowAssets;
+			sourceTree = "<group>";
+		};
+		40053D132E3B649A00345011 /* DrawShowControllers */ = {
+			isa = PBXGroup;
+			children = (
+				40053D142E3B64A600345011 /* DrawShowParentController.swift */,
+				40053D162E3B6B0F00345011 /* DrawShowLaunchController.swift */,
+				40053D182E3B6CA100345011 /* DrawShowMenuController.swift */,
+				40053D1A2E3B71F200345011 /* DrawShowInfoController.swift */,
+				40053D1C2E3B8F2800345011 /* DrawShowSettingsController.swift */,
+				40053D1E2E3B94BB00345011 /* DrawShowCompleteController.swift */,
+				40053D262E3BACB100345011 /* DrawShowShopController.swift */,
+				40053D222E3BA3B400345011 /* DrawShowLevelsController.swift */,
+				40053D242E3BAC1000345011 /* DrawShowGameController.swift */,
+				401E3B002E3CA4E100908D67 /* DrawShowScene.swift */,
+			);
+			path = DrawShowControllers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		40053CCB2E3B642700345011 /* DrawTheShow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 40053CE32E3B642800345011 /* Build configuration list for PBXNativeTarget "DrawTheShow" */;
+			buildPhases = (
+				40053CC82E3B642700345011 /* Sources */,
+				40053CC92E3B642700345011 /* Frameworks */,
+				40053CCA2E3B642700345011 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DrawTheShow;
+			packageProductDependencies = (
+				40053CFB2E3B646000345011 /* SnapKit */,
+			);
+			productName = DrawTheShow;
+			productReference = 40053CCC2E3B642700345011 /* DrawTheShow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		40053CC42E3B642700345011 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					40053CCB2E3B642700345011 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 40053CC72E3B642700345011 /* Build configuration list for PBXProject "DrawTheShow" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 40053CC32E3B642700345011;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				40053CFA2E3B646000345011 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 40053CCD2E3B642700345011 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				40053CCB2E3B642700345011 /* DrawTheShow */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		40053CCA2E3B642700345011 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40053D0D2E3B646A00345011 /* Assets.xcassets in Resources */,
+				40053D212E3B96FA00345011 /* PlayfairDisplay-Medium.ttf in Resources */,
+				40053D102E3B646A00345011 /* LaunchScreen.storyboard in Resources */,
+				401E3B052E3CE02800908D67 /* drawCancel.mp3 in Resources */,
+				401E3B062E3CE02800908D67 /* drawPinSound.mp3 in Resources */,
+				401E3B072E3CE02800908D67 /* drawWinSound.mp3 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		40053CC82E3B642700345011 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40053D1D2E3B8F2800345011 /* DrawShowSettingsController.swift in Sources */,
+				40053D152E3B64A600345011 /* DrawShowParentController.swift in Sources */,
+				40053D1F2E3B94BB00345011 /* DrawShowCompleteController.swift in Sources */,
+				40053D172E3B6B0F00345011 /* DrawShowLaunchController.swift in Sources */,
+				40053D272E3BACB100345011 /* DrawShowShopController.swift in Sources */,
+				40053D1B2E3B71F200345011 /* DrawShowInfoController.swift in Sources */,
+				40053D092E3B646A00345011 /* AppDelegate.swift in Sources */,
+				401E3B012E3CA4E100908D67 /* DrawShowScene.swift in Sources */,
+				40053D252E3BAC1000345011 /* DrawShowGameController.swift in Sources */,
+				40053D192E3B6CA100345011 /* DrawShowMenuController.swift in Sources */,
+				40053D232E3BA3B400345011 /* DrawShowLevelsController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		40053D052E3B646A00345011 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				40053D042E3B646A00345011 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		40053CE12E3B642800345011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		40053CE22E3B642800345011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		40053CE42E3B642800345011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DrawTheShow/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Draw the show";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eyaleporat.drawtheshow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		40053CE52E3B642800345011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DrawTheShow/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Draw the show";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eyaleporat.drawtheshow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		40053CC72E3B642700345011 /* Build configuration list for PBXProject "DrawTheShow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40053CE12E3B642800345011 /* Debug */,
+				40053CE22E3B642800345011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		40053CE32E3B642800345011 /* Build configuration list for PBXNativeTarget "DrawTheShow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40053CE42E3B642800345011 /* Debug */,
+				40053CE52E3B642800345011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		40053CFA2E3B646000345011 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		40053CFB2E3B646000345011 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 40053CFA2E3B646000345011 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 40053CC42E3B642700345011 /* Project object */;
+}

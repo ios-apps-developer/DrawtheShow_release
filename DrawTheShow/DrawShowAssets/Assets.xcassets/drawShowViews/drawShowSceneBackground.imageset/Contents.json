@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "drawShowSceneBackground.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
